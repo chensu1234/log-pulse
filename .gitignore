@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Config files with secrets
+.env
+*.config.json
+
+# Logs
+log/
+*.log
+*.ndjson
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build
+dist/
+
+# Test coverage
+coverage/

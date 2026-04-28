@@ -1,0 +1,42 @@
+{
+  "name": "log-pulse",
+  "version": "1.0.0",
+  "description": "Real-time log anomaly detection and alerting CLI tool for DevOps and SRE teams",
+  "main": "bin/log-pulse.js",
+  "bin": {
+    "log-pulse": "./bin/log-pulse.js"
+  },
+  "scripts": {
+    "start": "node bin/log-pulse.js",
+    "lint": "eslint bin/ lib/"
+  },
+  "keywords": [
+    "log",
+    "anomaly",
+    "detection",
+    "monitoring",
+    "devops",
+    "sre",
+    "logstash",
+    "syslog",
+    "alerting"
+  ],
+  "author": "c",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/cage/log-pulse"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "commander": "^11.1.0",
+    "dotenv": "^16.3.1",
+    "readline": "^1.3.0"
+  },
+  "devDependencies": {
+    "eslint": "^8.56.0"
+  }
+}

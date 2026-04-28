@@ -1,0 +1,14 @@
+{
+  "logFile": "/var/log/myapp/app.log",
+  "rulesFile": null,
+  "threshold": 10,
+  "window": 60,
+  "outputJson": false,
+  "logOutputFile": "./log/audit.log",
+  "webhookUrl": "https://hooks.slack.com/services/YOUR/WEBHOOK/URL",
+  "emailTo": "ops@example.com",
+  "smtpHost": "smtp.example.com",
+  "smtpPort": 587,
+  "smtpUser": "alerts@example.com",
+  "smtpPass": "your-smtp-password"
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "custom-db-connection",
+    "pattern": "\\b(sql|psql|mysql|mariadb).*(error|timeout|failed)\\b",
+    "severity": "critical",
+    "description": "Database connection or query failures"
+  },
+  {
+    "id": "custom-rate-limit",
+    "pattern": "\\brate.?limit\\b.*(exceeded|reached)\\b",
+    "severity": "warning",
+    "description": "Rate limiting events"
+  },
+  {
+    "id": "custom-payment",
+    "pattern": "\\b(payment|stripe|billing).*(failed|error|declined)\\b",
+    "severity": "critical",
+    "description": "Payment processing failures"
+  },
+  {
+    "id": "custom-security",
+    "pattern": "\\b(injection|xss|csrf|sqli|brute.?force)\\b",
+    "severity": "critical",
+    "description": "Security threat signatures"
+  }
+]
